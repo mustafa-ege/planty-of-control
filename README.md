@@ -31,7 +31,7 @@ PlantyOfControl keeps a plant healthy with as little help from you as possible.
 - 🤖 **Auto mode**: waters the plant when soil moisture drops below 15% and runs the fan when humidity goes above 80%
 - 🕹️ **Manual control**: water, fan, switch modes, or stop everything from the dashboard
 - 🌿 **Environmental compatibility score**: how well the current conditions match a set of plant profiles
-- 🛡️ **Safety built into the firmware**: pump runs are time-limited, there is a cooldown between runs, and actuators switch off when the connection drops (details [below](#-safety))
+- 🛡️ **Safety built into the firmware**: pump runs are time-limited, there is a cooldown between runs, and actuators switch off when the connection drops (details [below](#safety-rules))
 - ⚡ **Realtime updates** over WebSocket, with polling as a fallback, and an offline warning when the device stops reporting
 - 🧪 **Runs without hardware** in the [Wokwi](https://wokwi.com) ESP32 simulator
 
@@ -159,7 +159,7 @@ You can change both thresholds in `planty_config.h` (`PLANTY_FAN_HUMIDITY_THRESH
 
 Use the dashboard buttons (**Water 10s**, **Fan 5s**, **Stop all**, …) or send a command through the API (see [below](#-api)).
 
-### 🛡️ Safety
+### Safety rules
 
 The firmware protects the plant and the hardware no matter what it is told:
 
